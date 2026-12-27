@@ -16,14 +16,18 @@
 ### [LivelyDreams — Live Wallpapers](https://github.com/jinsu-2005/LivelyDreams) *(Windows 10 & 11 · Rust)*
 Ultra-lightweight open-source live wallpaper engine built in native Rust (`~6–13 MB RAM`, `0% GPU` auto-pause for games & maximized apps) with 4K hardware DXVA video decoding, interactive WebGL & 64-band WASAPI audio-reactive scenes, zero-flash transitions, custom Fluent themes, and a live community Discover Gallery.
 
-> [**Get it on Microsoft Store**](https://apps.microsoft.com/detail/9NJH2DT493S4) · [**Website**](https://jinsu-2005.github.io/LivelyDreams/) · [**Discover Gallery**](https://jinsu-2005.github.io/LivelyDreams-Gallery/) · [**Source Code**](https://github.com/jinsu-2005/LivelyDreams)
+> <a href="https://apps.microsoft.com/detail/9NJH2DT493S4"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get LivelyDreams from Microsoft" width="160" /></a>
+>
+> [**Microsoft Store**](https://apps.microsoft.com/detail/9NJH2DT493S4) · [**Website**](https://jinsu-2005.github.io/LivelyDreams/) · [**Discover Gallery**](https://jinsu-2005.github.io/LivelyDreams-Gallery/) · [**Source Code**](https://github.com/jinsu-2005/LivelyDreams)
 
 ---
 
 ### [NetSpeedDash](https://github.com/jinsu-2005/NetSpeedDash) *(Windows 11 · Rust)*
 Free, open-source Windows 11 taskbar and floating network speed monitor (`<3 MB RAM`, `0% idle GPU`) with 100% local Wi-Fi & per-app data usage tracking, built-in speed test, 16 themes, and 18 offline languages.
 
-> [**Get it on Microsoft Store**](https://apps.microsoft.com/detail/9NQ01VDRCK4G) · [**Website**](https://jinsu-2005.github.io/NetSpeedDash/) · [**Source Code**](https://github.com/jinsu-2005/NetSpeedDash)
+> <a href="https://apps.microsoft.com/detail/9NQ01VDRCK4G"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get NetSpeedDash from Microsoft" width="160" /></a>
+>
+> [**Microsoft Store**](https://apps.microsoft.com/detail/9NQ01VDRCK4G) · [**Website**](https://jinsu-2005.github.io/NetSpeedDash/) · [**Source Code**](https://github.com/jinsu-2005/NetSpeedDash)
 
 ---
 
